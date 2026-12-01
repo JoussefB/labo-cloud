@@ -36,8 +36,7 @@ jobs:
 
       - name: Stijlcontrole
         run: |
-          black --check src tests
-          flake8 src tests
+         ruff check .
       - name: Tests uitvoeren
         run: |
           pytest --maxfail=1 --disable-warnings -q
